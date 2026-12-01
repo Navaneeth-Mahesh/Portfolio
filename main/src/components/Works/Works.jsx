@@ -9,6 +9,7 @@ import imgInkFlow from '../../assets/works/03-inkflow.jpg'
 import imgBondly from '../../assets/works/04-bondly.jpg'
 import imgSpiceBox from '../../assets/works/05-SpiceBox.png'
 import imgAIAgent from '../../assets/works/06-AI-Agent.png'
+import imgCodeClarity from '../../assets/works/07-CodeClarity.png'
 
 /* ---------------------------------------------------------------- */
 /* Data                                                               */
@@ -104,6 +105,18 @@ const projects = [
     image: imgAIAgent,
     demo: 'No-Demo',
     github: 'https://github.com/Navaneeth-Mahesh/Local-AI-Agent',
+  },
+  {
+    id: '07',
+    title: 'CodeClarity',
+    category: 'AI Operating System',
+    subtitle: 'Your Code, Your Rules.',
+    description: 'A cutting-edge AI-powered code analysis and optimization tool that helps developers write cleaner, more efficient code. It provides real-time feedback, suggests improvements, and enforces coding standards — all while respecting user privacy and maintaining full control over their codebase.',
+    challenge: 'The main challenge was integrating advanced AI capabilities into a seamless developer workflow: implementing natural language processing for code understanding, designing an intuitive UI for code analysis, ensuring the tool respects user privacy, and maintaining high performance under various development scenarios.',
+    stack: ['React', 'TypeScript', 'Python', 'FastAPI', 'Gemini API', 'Ollama', 'RAG'],
+    image: imgCodeClarity,
+    demo: 'https://codeclarity-three.vercel.app/',
+    github: 'https://github.com/Navaneeth-Mahesh/CODE_REVIEW_LLM',
   },
 ]
 
